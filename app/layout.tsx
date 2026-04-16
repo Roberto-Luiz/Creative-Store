@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Isa Creative Studio",
-  description: "Portfolio e catalogo da Isa Creative Studio",
+  title: "Dociebelle Creative Studio",
+  description: "Portfolio e catalogo da Dociebelle Creative Studio",
 };
 
 export default function RootLayout({
